@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "夏夏动效库",
+    "description": "在左侧插件栏加入「夏夏动效库」入口：浏览并搜索本机克隆的开源 UI 动效库，查看每组动效的原片说明、AI 复刻提示词、包内接入 README 与本机源码、ZIP 路径。首次使用点击「下载动效库」，会把 xiaxia-motion/xiaxia-motion-library 浅克隆到 ~/.dsh/xiaxia-motion-library（约 82 MB，需要联网与本机 Git）；之后在「详情与更新」或「插件」里本插件的详情页点击「更新动效库」，手动执行 git pull --ff-only 拉取更新，不会自动更新。插件还会注册可选技能 xiaxia-motion 以及 xiaxia_motion_search、xiaxia_motion_read 工具，供 Agent 在开发 UI 动效时按需搜索、读取并改编源码。可在插件配置里修改 repoDir 与 upstreamUrl。关闭插件会移除侧栏入口、接口、技能与工具，已下载的仓库保留。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

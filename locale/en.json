@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Xiaxia motion library",
+    "description": "Adds a Xiaxia motion library entry to the left sidebar: browse and search a local clone of an open-source UI motion library, and read each effect's original notes, AI recreation prompt, package README and local source/ZIP paths. On first use, click Download motion library to shallow-clone xiaxia-motion/xiaxia-motion-library into ~/.dsh/xiaxia-motion-library (about 82 MB; needs a network connection and local Git). After that, click Update motion library in the panel's About & update view or on this plugin's page in Plugins to run git pull --ff-only manually; nothing updates automatically. The plugin also registers the optional xiaxia-motion Agent skill with the xiaxia_motion_search and xiaxia_motion_read tools, so an Agent can search, read and adapt motion source when building UI. The repoDir and upstreamUrl can be changed in the plugin config. Turning the plugin off removes the sidebar entry, API, skill and tools; the downloaded repository stays on disk.",
+    "detail": "docs/DETAIL.md"
+  }
+}

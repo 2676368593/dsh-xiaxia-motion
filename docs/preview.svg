@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <defs>
+    <linearGradient id="xxm-pv-bg" x1="20" y1="18" x2="620" y2="282" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F3FF"/>
+      <stop offset="1" stop-color="#EEF9F7"/>
+    </linearGradient>
+    <linearGradient id="xxm-pv-brand" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#5B4BE8"/>
+      <stop offset="1" stop-color="#2BBDAE"/>
+    </linearGradient>
+    <linearGradient id="xxm-pv-warm" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F6B26B"/>
+      <stop offset="1" stop-color="#EC7E7E"/>
+    </linearGradient>
+    <linearGradient id="xxm-pv-cool" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7DD7F2"/>
+      <stop offset="1" stop-color="#5B78E8"/>
+    </linearGradient>
+    <linearGradient id="xxm-pv-mint" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6FDCCB"/>
+      <stop offset="1" stop-color="#2BBDAE"/>
+    </linearGradient>
+    <clipPath id="xxm-pv-clip">
+      <rect x="20" y="18" width="600" height="264" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <rect x="20" y="18" width="600" height="264" rx="26" fill="url(#xxm-pv-bg)"/>
+  <g clip-path="url(#xxm-pv-clip)">
+    <circle cx="598" cy="30" r="86" fill="#DCD6FF" opacity="0.38"/>
+    <circle cx="34" cy="276" r="76" fill="#C8F1E9" opacity="0.38"/>
+  </g>
+
+  <!-- left rail -->
+  <rect x="40" y="42" width="48" height="216" rx="18" fill="#FFFFFF" stroke="#DAD5F5" stroke-width="1.4"/>
+  <circle cx="64" cy="69" r="13" fill="#5B4BE8"/>
+  <path d="M64 59.5c1.2 4.4 2.8 6.3 7.2 7.5-4.4 1.2-6 3.1-7.2 7.5-1.2-4.4-2.8-6.3-7.2-7.5 4.4-1.2 6-3.1 7.2-7.5Z" fill="#FFFFFF"/>
+  <rect x="56" y="99" width="16" height="16" rx="5" fill="#E5E1F7"/>
+  <circle cx="64" cy="138" r="8" fill="#E5E1F7"/>
+  <rect x="55" y="167" width="18" height="5" rx="2.5" fill="#E5E1F7"/>
+  <rect x="55" y="177" width="12" height="5" rx="2.5" fill="#E5E1F7"/>
+  <rect x="55" y="204" width="18" height="18" rx="6" fill="#E5E1F7"/>
+  <circle cx="64" cy="235" r="4" fill="#D5CFF2"/>
+
+  <!-- search bar and filter chips -->
+  <rect x="108" y="42" width="304" height="34" rx="17" fill="#FFFFFF" stroke="#DAD5F5" stroke-width="1.4"/>
+  <circle cx="128" cy="58" r="5.5" fill="none" stroke="#7C70C9" stroke-width="2"/>
+  <path d="M132.2 62.2 136.4 66.4" fill="none" stroke="#7C70C9" stroke-width="2" stroke-linecap="round"/>
+  <rect x="148" y="54" width="112" height="8" rx="4" fill="#E9E5F8"/>
+  <rect x="424" y="45" width="46" height="28" rx="14" fill="#5B4BE8"/>
+  <rect x="433" y="56" width="28" height="6" rx="3" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="480" y="45" width="46" height="28" rx="14" fill="#FFFFFF" stroke="#DAD5F5" stroke-width="1.4"/>
+  <rect x="489" y="56" width="28" height="6" rx="3" fill="#DDD8F2"/>
+
+  <!-- manual update badge -->
+  <circle cx="574" cy="60" r="25" fill="#FFFFFF" stroke="#DAD5F5" stroke-width="1.4"/>
+  <path d="M586.6 52.3A15 15 0 1 0 589 63.5" fill="none" stroke="url(#xxm-pv-brand)" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M586.6 44.2v8.4h-8.4" fill="none" stroke="#5B4BE8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M546 40.5c.6 2.3 1.4 3.1 3.7 3.9-2.3.8-3.1 1.6-3.7 3.9-.6-2.3-1.4-3.1-3.7-3.9 2.3-.8 3.1-1.6 3.7-3.9Z" fill="#F0A45C"/>
+  <circle cx="601.5" cy="78" r="2.1" fill="#2BBDAE"/>
+
+  <!-- card 1: selected sparkle effect -->
+  <rect x="108" y="92" width="146" height="76" rx="14" fill="#FFFFFF" stroke="#6B5CE7" stroke-width="1.8"/>
+  <rect x="108" y="108" width="4" height="30" rx="2" fill="url(#xxm-pv-brand)"/>
+  <circle cx="140" cy="124" r="17" fill="#EFEDFF"/>
+  <path d="M140 113.2c1.3 4.8 3.2 6.9 8 8.2-4.8 1.3-6.7 3.4-8 8.2-1.3-4.8-3.2-6.9-8-8.2 4.8-1.3 6.7-3.4 8-8.2Z" fill="url(#xxm-pv-brand)"/>
+  <path d="M127 133c-2.2-5.2.2-11.2 5.4-13.8" fill="none" stroke="#2BBDAE" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+  <circle cx="154.5" cy="115.5" r="2.2" fill="#F0A45C"/>
+  <rect x="170" y="112" width="64" height="9" rx="4.5" fill="#DDD9F4"/>
+  <rect x="170" y="128" width="48" height="7" rx="3.5" fill="#EBE8F8"/>
+  <rect x="170" y="145" width="30" height="7" rx="3.5" fill="#D8F3EE"/>
+
+  <!-- card 2: slider -->
+  <rect x="266" y="92" width="146" height="76" rx="14" fill="#FFFFFF" stroke="#E2DEF4" stroke-width="1.4"/>
+  <rect x="282" y="112" width="114" height="8" rx="4" fill="#E7E3F7"/>
+  <rect x="282" y="112" width="76" height="8" rx="4" fill="url(#xxm-pv-cool)"/>
+  <circle cx="358" cy="116" r="11" fill="#FFFFFF" stroke="#5B78E8" stroke-width="2.4"/>
+  <circle cx="358" cy="116" r="4" fill="#5B78E8"/>
+  <rect x="282" y="138" width="42" height="8" rx="4" fill="#E9E6F6"/>
+  <rect x="332" y="138" width="28" height="8" rx="4" fill="#DDEFFB"/>
+
+  <!-- card 3: loading ring -->
+  <rect x="424" y="92" width="146" height="76" rx="14" fill="#FFFFFF" stroke="#E2DEF4" stroke-width="1.4"/>
+  <circle cx="462" cy="130" r="19" fill="none" stroke="#E4F0FB" stroke-width="6"/>
+  <path d="M462 111a19 19 0 1 1-16.5 9.5" fill="none" stroke="url(#xxm-pv-cool)" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="462" cy="130" r="4" fill="#5B78E8"/>
+  <rect x="494" y="116" width="58" height="9" rx="4.5" fill="#DDD9F4"/>
+  <rect x="494" y="132" width="42" height="7" rx="3.5" fill="#EBE8F8"/>
+  <rect x="494" y="147" width="26" height="7" rx="3.5" fill="#E4F1FB"/>
+
+  <!-- card 4: stacked cards -->
+  <rect x="108" y="178" width="146" height="76" rx="14" fill="#FFFFFF" stroke="#E2DEF4" stroke-width="1.4"/>
+  <rect x="132" y="196" width="40" height="40" rx="9" fill="#F8E1D2" transform="rotate(-8 152 216)"/>
+  <rect x="128" y="198" width="40" height="40" rx="9" fill="#FBE9DE" stroke="#F0B088" stroke-width="1.5" transform="rotate(-2 148 218)"/>
+  <rect x="124" y="199" width="40" height="40" rx="9" fill="url(#xxm-pv-warm)"/>
+  <path d="M137 219c2.6-4.4 6-6.6 10-6.6 4 0 7.4 2.2 10 6.6-2.6 4.4-6 6.6-10 6.6-4 0-7.4-2.2-10-6.6Z" fill="#FFFFFF" opacity="0.92"/>
+  <circle cx="147" cy="219" r="4.2" fill="#EC7E7E"/>
+  <rect x="184" y="202" width="52" height="9" rx="4.5" fill="#DDD9F4"/>
+  <rect x="184" y="218" width="38" height="7" rx="3.5" fill="#EBE8F8"/>
+  <rect x="184" y="235" width="28" height="7" rx="3.5" fill="#FBE7D8"/>
+
+  <!-- card 5: toggle -->
+  <rect x="266" y="178" width="146" height="76" rx="14" fill="#FFFFFF" stroke="#E2DEF4" stroke-width="1.4"/>
+  <rect x="284" y="204" width="72" height="32" rx="16" fill="url(#xxm-pv-mint)"/>
+  <circle cx="338" cy="220" r="12" fill="#FFFFFF"/>
+  <circle cx="338" cy="220" r="4.2" fill="#2BBDAE" opacity="0.55"/>
+  <path d="M371 208c1.2 4.2 2.8 6 7 7.2-4.2 1.2-5.8 3-7 7.2-1.2-4.2-2.8-6-7-7.2 4.2-1.2 5.8-3 7-7.2Z" fill="#F0A45C" opacity="0.85"/>
+  <rect x="374" y="236" width="26" height="6" rx="3" fill="#D8F3EE"/>
+
+  <!-- card 6: heart like -->
+  <rect x="424" y="178" width="146" height="76" rx="14" fill="#FFFFFF" stroke="#E2DEF4" stroke-width="1.4"/>
+  <circle cx="460" cy="218" r="22" fill="#FDECEC"/>
+  <path d="M460 229.5c-9.6-6.3-13.2-11-13.2-15.8 0-3.8 2.9-6.7 6.6-6.7 2.6 0 4.9 1.4 6.6 3.8 1.7-2.4 4-3.8 6.6-3.8 3.7 0 6.6 2.9 6.6 6.7 0 4.8-3.6 9.5-13.2 15.8Z" fill="url(#xxm-pv-warm)"/>
+  <path d="M472.5 190.5c.7 2.5 1.6 3.4 4.1 4.2-2.5.8-3.4 1.7-4.1 4.2-.7-2.5-1.6-3.4-4.1-4.2 2.5-.8 3.4-1.7 4.1-4.2Z" fill="#F0A45C"/>
+  <rect x="494" y="202" width="58" height="9" rx="4.5" fill="#DDD9F4"/>
+  <rect x="494" y="218" width="42" height="7" rx="3.5" fill="#EBE8F8"/>
+  <rect x="494" y="235" width="28" height="7" rx="3.5" fill="#FBE7D8"/>
+</svg>

@@ -1,0 +1,72 @@
+{
+  "name": "dsh-xiaxia-motion",
+  "version": "1.0.0",
+  "description": "Xiaxia motion library for DeepSeek Harness: browse and search an open-source UI motion library in the sidebar, read each effect's prompt and source, let an optional Agent skill adapt it, and pull library updates manually.",
+  "license": "MIT",
+  "author": {
+    "name": "2676368593",
+    "url": "https://github.com/2676368593"
+  },
+  "homepage": "https://github.com/2676368593/dsh-xiaxia-motion#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2676368593/dsh-xiaxia-motion.git"
+  },
+  "bugs": {
+    "url": "https://github.com/2676368593/dsh-xiaxia-motion/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "ui-motion",
+    "motion-library",
+    "agent-skill",
+    "xiaxia-motion"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "library.js",
+    "tools.js",
+    "skills",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "assets",
+    "screenshots.json",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/plugin.test.mjs",
+    "check": "node --check index.js && node --check library.js && node --check tools.js && node --check client.js && node --test tests/plugin.test.mjs"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
