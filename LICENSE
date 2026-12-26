@@ -19,17 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-
-This plugin reads, but does not bundle, the motion library at
-https://github.com/xiaxia-motion/xiaxia-motion-library .
-That repository's original source and documentation are MIT licensed:
-
-MIT License
-
-Copyright (c) 2026 夏夏的AI灵感
-
-See the upstream repository's LICENSE file and each downloaded ZIP package for
-the full upstream and third-party notices. Motion library content is not covered
-by the copyright line above for the plugin code.

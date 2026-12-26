@@ -134,5 +134,5 @@ node --test tests/plugin.test.mjs
 ## License and attribution
 
 - Plugin code: [MIT](LICENSE).
-- Motion source, prompts and notes come from [xiaxia-motion/xiaxia-motion-library](https://github.com/xiaxia-motion/xiaxia-motion-library), published by **夏夏的AI灵感** under the MIT License (Copyright (c) 2026 夏夏的AI灵感). This plugin does not redistribute that source; after downloading, keep the upstream `LICENSE`, `source/NOTICES.md` and the license files inside each ZIP. Third-party runtimes, fonts and photographs keep their own licenses.
+- Motion source, prompts and notes come from [xiaxia-motion/xiaxia-motion-library](https://github.com/xiaxia-motion/xiaxia-motion-library), published by **夏夏的AI灵感** under the MIT License (Copyright (c) 2026 夏夏的AI灵感). This plugin does not redistribute that source; after downloading, keep the upstream `LICENSE`, `source/NOTICES.md` and the license files inside each ZIP. Third-party runtimes, fonts and photographs keep their own licenses. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 - This is a community plugin, not affiliated with 夏夏的AI灵感 or DeepSeek.

@@ -160,5 +160,5 @@ node --test tests/plugin.test.mjs
 ## 许可与署名
 
 - 本插件代码：[MIT](LICENSE)。
-- 动效源码、提示词与说明来自 [xiaxia-motion/xiaxia-motion-library](https://github.com/xiaxia-motion/xiaxia-motion-library)，由 **夏夏的AI灵感** 按 MIT 许可发布（Copyright (c) 2026 夏夏的AI灵感）。本插件不重新分发这些源码；下载后请保留上游 `LICENSE`、`source/NOTICES.md` 与各 ZIP 内的许可文件。第三方运行库、字体、摄影等素材适用各自许可。
+- 动效源码、提示词与说明来自 [xiaxia-motion/xiaxia-motion-library](https://github.com/xiaxia-motion/xiaxia-motion-library)，由 **夏夏的AI灵感** 按 MIT 许可发布（Copyright (c) 2026 夏夏的AI灵感）。本插件不重新分发这些源码；下载后请保留上游 `LICENSE`、`source/NOTICES.md` 与各 ZIP 内的许可文件。第三方运行库、字体、摄影等素材适用各自许可。详见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
 - 本项目是第三方社区插件，与夏夏的AI灵感、DeepSeek 均无隶属关系。
