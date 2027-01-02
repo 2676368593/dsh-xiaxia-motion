@@ -6,7 +6,7 @@
 
 ![夏夏动效库面板：统计、搜索、筛选与动效卡片](assets/screenshot-library.png)
 
-> 截图来自 DSH Desktop `0.3.0-rc.4`。初装时从上游读取到 352 组动效、37 期主题，其中 255 组可交互；内容随上游更新变化。
+> 截图采集自 1.0.0 发布时的 DSH Desktop `0.3.0-rc.4`（当时上游有 352 组动效、37 期主题）。1.0.1 已在 DSH Desktop `0.4.0-rc.2` 上复核；目录数量随上游更新变化（复核时已更新到 362 组、38 期）。
 
 ## 功能
 
@@ -20,7 +20,7 @@
 
 ## 环境要求
 
-- DeepSeek Harness `^0.3.0-rc.4`（已在 DSH Desktop `0.3.0-rc.4` 上验证）。
+- DeepSeek Harness `^0.3.0-rc.4 || ^0.4.0-rc.2`（已在 DSH Desktop `0.3.0-rc.4` 和 `0.4.0-rc.2` 上验证）。
 - Node.js 20 或更新版本（随 DSH 提供；插件无独立运行时依赖）。
 - 系统 `git` 在 `PATH` 中——只有下载 / 更新动效库时需要。
 - 能访问 GitHub（首次下载约 82 MB，浅克隆）；之后更新为增量拉取。
@@ -39,8 +39,8 @@
 # 直接从 GitHub 源码安装（无需构建）
 dsh plugin --profile <profile> add github:2676368593/dsh-xiaxia-motion
 
-# 或使用 v1.0.0 的预构建发布包
-dsh plugin --profile <profile> add https://github.com/2676368593/dsh-xiaxia-motion/releases/download/v1.0.0/dsh-xiaxia-motion-1.0.0.tgz
+# 或使用 v1.0.1 的预构建发布包（支持 DSH 0.3.0-rc.4 与 0.4.0-rc.2）
+dsh plugin --profile <profile> add https://github.com/2676368593/dsh-xiaxia-motion/releases/download/v1.0.1/dsh-xiaxia-motion-1.0.1.tgz
 ```
 
 也可以通过插件市场搜索「夏夏动效库」安装（上架状态以 [插件市场目录](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 为准）。

@@ -1,6 +1,6 @@
 {
   "name": "dsh-xiaxia-motion",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Xiaxia motion library for DeepSeek Harness: browse and search an open-source UI motion library in the sidebar, read each effect's prompt and source, let an optional Agent skill adapt it, and pull library updates manually.",
   "license": "MIT",
   "author": {
@@ -45,6 +45,7 @@
     "icon.svg",
     "README.md",
     "README.en.md",
+    "CHANGELOG.md",
     "LICENSE",
     "THIRD_PARTY_NOTICES.md"
   ],
@@ -54,7 +55,7 @@
   },
   "engines": {
     "node": ">=20",
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.3.0-rc.4 || ^0.4.0-rc.2"
   },
   "dsh": {
     "bundle": {

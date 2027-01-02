@@ -6,7 +6,7 @@ A plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
 
 ![Xiaxia motion library panel: stats, search, filters and motion cards](assets/screenshot-library.png)
 
-> Screenshot from DSH Desktop `0.3.0-rc.4`. On first install the upstream catalog contains 352 effects across 37 issues, 255 of them interactive; the contents follow upstream updates.
+> Screenshot captured for the 1.0.0 release on DSH Desktop `0.3.0-rc.4` (the upstream catalog then had 352 effects across 37 issues). Version 1.0.1 was re-checked on DSH Desktop `0.4.0-rc.2`; catalog counts follow upstream updates (362 effects across 38 issues at the time of that check).
 
 ## Features
 
@@ -20,7 +20,7 @@ A plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
 
 ## Requirements
 
-- DeepSeek Harness `^0.3.0-rc.4` (verified on DSH Desktop `0.3.0-rc.4`).
+- DeepSeek Harness `^0.3.0-rc.4 || ^0.4.0-rc.2` (verified on DSH Desktop `0.3.0-rc.4` and `0.4.0-rc.2`).
 - Node.js 20 or newer (shipped with DSH; no separate runtime dependencies).
 - `git` on `PATH`, needed only when downloading or updating the library.
 - Access to GitHub (the first download is about 82 MB, shallow clone).
@@ -39,8 +39,8 @@ After installing, confirm **夏夏动效库 / dsh-xiaxia-motion** is enabled on 
 # Install from GitHub source (no build)
 dsh plugin --profile <profile> add github:2676368593/dsh-xiaxia-motion
 
-# Or use the prebuilt v1.0.0 release tarball
-dsh plugin --profile <profile> add https://github.com/2676368593/dsh-xiaxia-motion/releases/download/v1.0.0/dsh-xiaxia-motion-1.0.0.tgz
+# Or use the prebuilt v1.0.1 release tarball (supports DSH 0.3.0-rc.4 and 0.4.0-rc.2)
+dsh plugin --profile <profile> add https://github.com/2676368593/dsh-xiaxia-motion/releases/download/v1.0.1/dsh-xiaxia-motion-1.0.1.tgz
 ```
 
 You can also search the plugin market for 夏夏动效库 once it is listed (see the [awesome-dsh-plugin directory](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)).

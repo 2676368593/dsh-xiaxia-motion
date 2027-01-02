@@ -372,3 +372,17 @@ test('a failed first download leaves no partial clone and an empty existing dire
     await fsp.rm(tmp, { recursive: true, force: true })
   }
 })
+
+test('the package manifest declares the DSH 0.4 install surface and both tested host ranges', () => {
+  const manifest = JSON.parse(fs.readFileSync(new URL('../package.json', import.meta.url), 'utf8'))
+  assert.equal(manifest.name, 'dsh-xiaxia-motion')
+  assert.equal(manifest.dsh.bundle.patch, './cordis.patch.yml')
+  assert.equal(manifest.dsh.client.platform, 'web')
+  assert.ok(Array.isArray(manifest.dsh.client.inject))
+  assert.equal(manifest.engines.node, '>=20')
+  assert.equal(manifest.engines.dsh, '^0.3.0-rc.4 || ^0.4.0-rc.2')
+  assert.match(manifest.version, /^\d+\.\d+\.\d+$/)
+  for (const file of ['index.js', 'library.js', 'tools.js', 'client.js', 'skills/xiaxia-motion.md', 'cordis.patch.yml', 'icon.svg']) {
+    assert.ok(fs.existsSync(new URL('../' + file, import.meta.url)), file + ' should exist')
+  }
+})
